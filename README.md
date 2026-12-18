@@ -1,4 +1,4 @@
-# 🔧 CryptoDai's Universal Bot Environment Setup (All Tech – Ubuntu + Termux)
+# 🔧 DalleDai's Universal Bot Environment Setup (All Tech – Ubuntu + Termux)
 
 This guide sets up **all dependencies** required to run any of your bots, including:
 - 🐍 Python Bots
@@ -31,7 +31,7 @@ Supports both **Ubuntu Desktop** and **Android Termux**.
 ### 1. Update System
 ```bash
 sudo apt update && sudo apt upgrade
-````
+```
 
 ### 2. Install Git
 
@@ -56,7 +56,7 @@ sudo apt install openjdk-21-jdk
 ```bash
 sudo apt install nodejs npm
 ```
-### 6. Install nano :
+### 6. Install nano
 ```bash
 sudo apt update
 sudo apt install nano
@@ -160,6 +160,6 @@ Each bot should include:
 ## 👨‍💻 Maintained by Mahesh
 
 Part of the **YetiDAO Bot Suite**
-Telegram: [@cryptodai3](https://t.me/cryptodai3)
+Telegram: [@dalle_dai](https://t.me/dalle_dai)
 
 ---
