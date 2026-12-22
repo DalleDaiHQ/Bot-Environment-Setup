@@ -160,6 +160,6 @@ Each bot should include:
 ## 👨‍💻 Maintained by Mahesh
 
 Part of the **YetiDAO Bot Suite**
-Telegram: [@dalle_dai](https://t.me/dalle_dai)
+Telegram: [@dalle_dai](https://t.me/DalleDai)
 
 ---
